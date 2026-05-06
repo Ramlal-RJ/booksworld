@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Payment - Books World</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cardpayment.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-layer-group"></i>
+                Books World
+            </a>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn btn-primary nav-login">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="cardpay-main container">
+        <h1 class="page-title">Card Payment</h1>
+
+        <div class="card-graphic-wrapper">
+            <img src="images/card.png" alt="Card Details" class="card-illustration-img">
+        </div>
+
+        <div class="payment-content">
+            <form class="card-form" action="success.html" method="POST">
+                <div class="form-group">
+                    <label for="cardNumber">Card Number</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456">
+                        <i class="fa-regular fa-credit-card input-icon"></i>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="nameOnCard">Name on Card</label>
+                    <input type="text" id="nameOnCard" placeholder="Jane Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="expiryDate">Expiry Date (MM/YY)</label>
+                    <input type="text" id="expiryDate" placeholder="12/24">
+                </div>
+
+                <div class="form-group">
+                    <label for="cvv">CVV</label>
+                    <input type="text" id="cvv" placeholder="123">
+                </div>
+
+                <p class="secure-text">Your card details are encrypted and secure.</p>
+            </form>
+
+            <div class="summary-section">
+                <div class="summary-row">
+                    <span>Fine Amount</span>
+                    <span>$15.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Service Fee</span>
+                    <span>$0.00</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total Amount</span>
+                    <span>$15.00</span>
+                </div>
+
+                <div class="action-row">
+                    <button type="button" class="btn-pay-now-wide" onclick="window.location.href='paysucess.html'">Pay Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Books World
+                </a>
+                <ul class="footer-links-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-middle">
+                <ul class="footer-links-middle">
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+                <div class="copyright">
+                    <p>&copy; 2024 Academica Library. All rights reserved.</p>
+                </div>
+            </div>
+
+            <div class="footer-col address-col">
+                <h4 class="footer-title">Address</h4>
+                <p>45,west street, cornrer</p>
+                <p>3erg floor, chennai-60001</p>
+            </div>
+
+            <div class="footer-col email-col">
+                <h4 class="footer-title">Email</h4>
+                <p>paygen1234@gmail.com</p>
+                <div class="social-section">
+                    <h4 class="footer-title">Social</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

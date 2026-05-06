@@ -1,0 +1,181 @@
+/* User Management Page Specific Styles */
+
+.usermgmt-main {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.page-header {
+    margin-bottom: 40px;
+}
+
+.page-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+.page-subtitle {
+    font-size: 16px;
+    color: #6B7280;
+}
+
+/* Sections */
+.actions-section, 
+.stats-section, 
+.recent-activity-section {
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.button-group {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-add-user {
+    background-color: #F59E0B;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-add-user:hover {
+    background-color: #D97706;
+}
+
+.btn-view-users {
+    background-color: #F3F4F6;
+    color: #111827;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-view-users:hover {
+    background-color: #E5E7EB;
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background-color: #ffffff;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #111827;
+    margin-bottom: 15px;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111827;
+}
+
+/* Table */
+.table-container {
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    overflow-x: auto;
+    background-color: #ffffff;
+}
+
+.activity-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.activity-table th, 
+.activity-table td {
+    padding: 16px 24px;
+}
+
+.activity-table th {
+    font-size: 13px;
+    font-weight: 500;
+    color: #6B7280;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.activity-table td {
+    border-bottom: 1px solid #E5E7EB;
+    vertical-align: middle;
+}
+
+.activity-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.user-name {
+    font-size: 14px;
+    color: #374151;
+}
+
+/* Badges */
+.badge {
+    display: inline-block;
+    background-color: #F3F4F6;
+    color: #111827;
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    min-width: 100px;
+    text-align: center;
+}
+
+.text-muted {
+    font-size: 13px;
+    color: #9CA3AF;
+}
+
+.action-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: #4B5563;
+    text-decoration: none;
+}
+
+.action-link:hover {
+    color: #111827;
+    text-decoration: underline;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

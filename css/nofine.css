@@ -1,0 +1,132 @@
+/* No Fine/Return Success Page Specific Styles */
+
+.nofine-main {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* Success Graphic */
+.success-graphic {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto 40px auto;
+}
+
+.nofine-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.nofine-css-graphic {
+    width: 100%;
+    aspect-ratio: 16/10;
+    background: linear-gradient(to bottom, #374151, #111827); /* Dark gray to almost black */
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0 -20px 50px rgba(255, 255, 255, 0.05); /* Subtle inner glow at bottom like image */
+}
+
+.nofine-css-graphic i {
+    font-size: 160px;
+    color: #ffffff;
+}
+
+/* Content Text */
+.nofine-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.nofine-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.nofine-message {
+    font-size: 16px;
+    color: #374151;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.nofine-status {
+    font-size: 15px;
+    color: #6B7280;
+    margin-bottom: 35px;
+}
+
+/* Action Buttons */
+.action-buttons-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.btn-dashboard-blue {
+    background-color: #1D4ED8; /* Solid blue */
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(29, 78, 216, 0.2);
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-dashboard-blue:hover {
+    background-color: #1E40AF;
+}
+
+.btn-dashboard-blue:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 5px rgba(29, 78, 216, 0.2);
+}
+
+.btn-view-books-light {
+    background-color: #F3F4F6; /* Light gray */
+    color: #111827;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid #E5E7EB;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-view-books-light:hover {
+    background-color: #E5E7EB;
+}
+
+.btn-view-books-light:active {
+    transform: translateY(1px);
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+    .action-buttons-center {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn-dashboard-blue, .btn-view-books-light {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nofine-css-graphic i {
+        font-size: 100px;
+    }
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books - Books World</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/books.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-layer-group"></i>
+                Books World
+            </a>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn btn-primary nav-login">Login</a>
+                <a href="#" class="btn btn-outline nav-register">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content for Books Page -->
+    <main>
+        <div class="books-header">
+            <h1>Search & Browse Books</h1>
+            <p>Explore our extensive collection of academic resources.</p>
+        </div>
+
+        <div class="search-container">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" placeholder="Search  for books by title, author, or keyword">
+        </div>
+
+        <div class="books-grid">
+            <!-- Book 1 -->
+            <div class="book-card">
+                <img src="images/physics.jpg"
+                    alt="Introduction to Quantum Physics" class="book-cover">
+                <h3 class="book-title">Introduction to Quantum Physics</h3>
+                <p class="book-author">Dr. Ethan Harper</p>
+            </div>
+
+            <!-- Book 2 -->
+            <div class="book-card">
+                <img src="images/Ancient Civilizations.jpg" alt="The History of Ancient Civilizations"
+                    class="book-cover">
+                <h3 class="book-title">The History of Ancient Civilizations</h3>
+                <p class="book-author">Dr. Eleanor Vance</p>
+            </div>
+
+            <!-- Book 3 -->
+            <div class="book-card">
+                <img src="images/Calculus.jpg" alt="Advanced Calculus for Engineers" class="book-cover">
+                <h3 class="book-title">Advanced Calculus for Engineers</h3>
+                <p class="book-author">Prof. Charles Bennett</p>
+            </div>
+
+            <!-- Book 4 -->
+            <div class="book-card">
+                <img src="images/Biology.jpg" alt="Molecular Biology: A Comprehensive Guide" class="book-cover">
+                <h3 class="book-title">Molecular Biology: A Comprehensive Guide</h3>
+                <p class="book-author">Dr. Olivia Carter</p>
+            </div>
+
+            <!-- Book 5 -->
+            <div class="book-card">
+                <img src="images/Shakesphere.jpg" alt="Shakespeare's Complete Works" class="book-cover">
+                <h3 class="book-title">Shakespeare's Complete Works</h3>
+                <p class="book-author">William Shakespeare</p>
+            </div>
+
+            <!-- Book 6 -->
+            <div class="book-card">
+                <img src="images/DataAnalaysis.jpg" alt="The Art of Data Analysis" class="book-cover">
+                <h3 class="book-title">The Art of Data Analysis</h3>
+                <p class="book-author">Dr. Sophia Turner</p>
+            </div>
+
+            <!-- Book 7 -->
+            <div class="book-card">
+                <img src="images/Philosophy.jpg" alt="Philosophy of Mind" class="book-cover">
+                <h3 class="book-title">Philosophy of Mind</h3>
+                <p class="book-author">Prof. Daniel Reed</p>
+            </div>
+
+            <!-- Book 8 -->
+            <div class="book-card">
+                <img src="images/EconomicTrends.jpg" alt="World Economic Trends 2024" class="book-cover">
+                <h3 class="book-title">World Economic Trends 2024</h3>
+                <p class="book-author">Global Economics Institute</p>
+            </div>
+
+            <!-- Book 9 -->
+            <div class="book-card">
+                <img src="images/creativewriting.jpg" alt="Creative Writing Handbook" class="book-cover">
+                <h3 class="book-title">Creative Writing Handbook</h3>
+                <p class="book-author">Ms. Amelia Hayes</p>
+            </div>
+
+            <!-- Book 10 -->
+            <div class="book-card">
+                <img src="images/EnviromentalScience.jpg" alt="Environmental Science Fundamentals" class="book-cover">
+                <h3 class="book-title">Environmental Science Fundamentals</h3>
+                <p class="book-author">Dr. Noah Foster</p>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <a href="#" class="page-link"><i class="fa-solid fa-chevron-left page-icon"></i></a>
+            <a href="#" class="page-link active">1</a>
+            <a href="#" class="page-link">2</a>
+            <a href="#" class="page-link">3</a>
+            <a href="#" class="page-link">4</a>
+            <a href="#" class="page-link">5</a>
+            <a href="#" class="page-link"><i class="fa-solid fa-chevron-right page-icon"></i></a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo footer-logo">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Books World
+                </a>
+                <ul class="footer-links-list">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-middle">
+                <ul class="footer-links-middle">
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+                <div class="copyright">
+                    <p>&copy; 2026 Academica Library. All rights reserved.</p>
+                </div>
+            </div>
+
+            <div class="footer-col address-col">
+                <h4 class="footer-title">Address</h4>
+                <p>12A,Car street, Egmore</p>
+                <p>chennai-60001</p>
+            </div>
+
+            <div class="footer-col email-col">
+                <h4 class="footer-title">Email</h4>
+                <p>Booksworld@gmail.com</p>
+                <div class="social-section">
+                    <h4 class="footer-title">Social</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

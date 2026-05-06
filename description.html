@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Details - Books World</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/description.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-layer-group"></i>
+                Books World
+            </a>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn btn-primary nav-login">Login</a>
+                <a href="#" class="btn btn-outline nav-register">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content for Description Page -->
+    <main class="description-main">
+        <div class="container description-container">
+            <h1 class="page-title">Book Details</h1>
+            
+            <!-- Top Section: Book Intro -->
+            <div class="book-intro-section">
+                <div class="book-intro-content">
+                    <h2 id="desc-book-title" class="book-title">The History of Modern Physics</h2>
+                    <p id="desc-book-subtitle" class="book-subtitle">Explore the evolution of physics from the late 19th century to the present day, covering quantum mechanics, relativity, and particle physics.</p>
+                    <button class="btn-borrow" onclick="window.location.href='borrow.html'">Borrow Book <i class="fa-solid fa-book-open"></i></button>
+                </div>
+                <div class="book-intro-image">
+                    <img id="desc-book-img" src="https://placehold.co/600x800/1e3a8a/ffffff?text=Modern+Physics" alt="Book Cover">
+                </div>
+            </div>
+
+            <!-- Middle Section: Book Metadata -->
+            <div class="book-metadata-section">
+                <h3 class="section-heading">Book Details</h3>
+                
+                <div class="metadata-table">
+                    <div class="metadata-row">
+                        <div class="metadata-col">
+                            <span class="meta-label">Author</span>
+                            <span id="desc-book-author" class="meta-value">Dr. Eleanor Vance</span>
+                        </div>
+                        <div class="metadata-col">
+                            <span class="meta-label">ISBN</span>
+                            <span class="meta-value">365-36587589-25-4</span>
+                        </div>
+                    </div>
+                    
+                    <div class="metadata-row">
+                        <div class="metadata-col">
+                            <span class="meta-label">Publisher</span>
+                            <span class="meta-value">Academic press</span>
+                        </div>
+                        <div class="metadata-col">
+                            <span class="meta-label">Publish date</span>
+                            <span class="meta-value">12-12-1990</span>
+                        </div>
+                    </div>
+                    
+                    <div class="metadata-row">
+                        <div class="metadata-col">
+                            <span class="meta-label">Avaliable Copies</span>
+                            <span class="meta-value">3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Section: Description -->
+            <div class="book-description-section">
+                <h3 class="section-heading">Description</h3>
+                <p id="desc-book-synopsis" class="description-text">This comprehensive volume traces the development of modern physics, from the groundbreaking discoveries of the late 19th century to the cutting-edge research of today. It delves into the key theories and experiments that have shaped our understanding of the universe, including quantum mechanics, relativity, and particle physics. The book also examines the contributions of prominent physicists and the societal impact of their work. Ideal for students and researchers alike, this book provides a thorough and engaging overview of the field.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo footer-logo">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Books World
+                </a>
+                <ul class="footer-links-list">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col footer-middle">
+                <ul class="footer-links-middle">
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+                <div class="copyright">
+                    <p>&copy; 2024 Academica Library. All rights reserved.</p>
+                </div>
+            </div>
+            
+            <div class="footer-col address-col">
+                <h4 class="footer-title">Address</h4>
+                 <p>45,west street, cornrer</p>
+                <p>3erg floor, chennai-60001</p>
+            </div>
+
+            <div class="footer-col email-col">
+                <h4 class="footer-title">Email</h4>
+                <p>paygen1234@gmail.com</p>
+                <div class="social-section">
+                    <h4 class="footer-title">Social</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="js/description.js"></script>
+</body>
+</html>

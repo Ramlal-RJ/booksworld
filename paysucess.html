@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Successful - Books World</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/paysucess.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-layer-group"></i>
+                Books World
+            </a>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn btn-primary nav-login">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="paysuccess-main container">
+        <div class="success-header">
+            <div class="success-icon">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h1 class="success-title">Payment Successful</h1>
+            <p class="success-message">Your payment has been completed successfully. Thank you for clearing the library fine.</p>
+        </div>
+
+        <div class="payment-details-list">
+            
+            <div class="detail-row">
+                <div class="detail-info">
+                    <h4>Payment ID / Transaction ID</h4>
+                    <p>1234567890</p>
+                </div>
+                <div class="detail-image">
+                    <img src="images/success-card1.png" alt="Gold Card" class="placeholder-img" onerror="this.src='https://images.unsplash.com/photo-1589758438368-0ad531db3366?auto=format&fit=crop&w=300&q=80'">
+                </div>
+            </div>
+
+            <div class="detail-row">
+                <div class="detail-info">
+                    <h4>Paid Amount</h4>
+                    <p>$25.00</p>
+                </div>
+                <div class="detail-image">
+                    <img src="images/success-coins.png" alt="Coins" class="placeholder-img" onerror="this.src='https://images.unsplash.com/photo-1610550478083-d5d83da15494?auto=format&fit=crop&w=300&q=80'">
+                </div>
+            </div>
+
+            <div class="detail-row">
+                <div class="detail-info">
+                    <h4>Payment Date</h4>
+                    <p>July 26, 2024</p>
+                </div>
+                <div class="detail-image">
+                    <img src="images/success-calendar.png" alt="Calendar" class="placeholder-img" onerror="this.src='https://images.unsplash.com/photo-1506784951206-396226fac5af?auto=format&fit=crop&w=300&q=80'">
+                </div>
+            </div>
+
+            <div class="detail-row">
+                <div class="detail-info">
+                    <h4>Payment Method</h4>
+                    <p>Card</p>
+                </div>
+                <div class="detail-image">
+                    <img src="images/success-card2.png" alt="Payment Method Card" class="placeholder-img" onerror="this.src='https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=300&q=80'">
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <a href="libdash.html" class="btn-dashboard">Go to Dashboard</a>
+                <a href="issuedbooks.html" class="btn-view-books">View My Books</a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Books World
+                </a>
+                <ul class="footer-links-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-middle">
+                <ul class="footer-links-middle">
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+                <div class="copyright">
+                    <p>&copy; 2024 Academica Library. All rights reserved.</p>
+                </div>
+            </div>
+
+            <div class="footer-col address-col">
+                <h4 class="footer-title">Address</h4>
+                <p>45,west street, cornrer</p>
+                <p>3erg floor, chennai-60001</p>
+            </div>
+
+            <div class="footer-col email-col">
+                <h4 class="footer-title">Email</h4>
+                <p>paygen1234@gmail.com</p>
+                <div class="social-section">
+                    <h4 class="footer-title">Social</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

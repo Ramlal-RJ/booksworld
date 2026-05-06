@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books World - Smart Library Management System</title>
+    <meta name="description" content="Books World is a premium smart library management system offering vast book collections, borrowing tracking, and admin features.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-layer-group"></i>
+                Books World
+            </a>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#">Home</a>
+                <a href="books.html">Books</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn btn-primary nav-login">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Smart Library Management System</h1>
+            <p>Streamline your library operations with our intuitive and powerful platform. Manage books,<br>members, and more with ease.</p>
+            <div class="hero-actions">
+                <a href="books.html" class="btn btn-primary btn-lg">Browse Books</a>
+                <a href="login.html" class="btn btn-white btn-lg">Login</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <!-- Giant background book SVG -->
+        <div class="bg-book-icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 19V5C4 3.89543 4.89543 3 6 3H19.4C19.7314 3 20 3.26863 20 3.6V16.7143C20 17.922 19.0681 18.9242 17.8638 18.9956C13.885 19.2315 9.88496 19.2315 5.9062 18.9956C4.8465 18.9328 4 18.0559 4 16.9926V19ZM4 19C4 20.1046 4.89543 21 6 21H19.4C19.7314 21 20 20.7314 20 20.4V19.5" stroke="#EAEAEA" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 3V19" stroke="#EAEAEA" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+
+        <div class="sections-wrapper">
+            <!-- Key Features Section -->
+            <section id="features" class="section features-section">
+                <div class="container">
+                    <div class="section-header-left">
+                        <h2 class="section-title">Key Features</h2>
+                        <p class="section-subtitle">Explore the powerful features that make our library management system the best choice for your institution.</p>
+                    </div>
+                    <div class="grid-4 features-grid">
+                        <div class="card feature-card">
+                            <div class="icon-wrapper"><i class="fa-solid fa-magnifying-glass"></i></div>
+                            <h3>Search Books</h3>
+                            <p>Quickly find books by title, author, or keyword with our advanced search functionality.</p>
+                        </div>
+                        <div class="card feature-card">
+                            <div class="icon-wrapper"><i class="fa-solid fa-book-open"></i></div>
+                            <h3>Borrow & Return</h3>
+                            <p>Easily manage borrowing and returning of books with a simple and intuitive interface.</p>
+                        </div>
+                        <div class="card feature-card">
+                            <div class="icon-wrapper"><i class="fa-regular fa-calendar-check"></i></div>
+                            <h3>Track Due Dates</h3>
+                            <p>Keep track of due dates and send reminders to members to avoid late returns.</p>
+                        </div>
+                        <div class="card feature-card">
+                            <div class="icon-wrapper"><i class="fa-solid fa-user-shield"></i></div>
+                            <h3>Admin Management</h3>
+                            <p>Manage all aspects of your library including books, members, and settings with our comprehensive admin panel.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why Choose Us Section -->
+            <section id="about" class="section why-choose-us">
+                <div class="container">
+                    <div class="section-header-left">
+                        <h2 class="section-title">Why Choose Us</h2>
+                    </div>
+                    <div class="grid-4 why-choose-grid">
+                        <div class="card choose-card">
+                            <div class="icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                            <h4>Simple Interface</h4>
+                            <p>Intuitive design for easy navigation and use.</p>
+                        </div>
+                        <div class="card choose-card">
+                            <div class="icon-box"><i class="fa-regular fa-clock"></i></div>
+                            <h4>Accurate & Fast Management</h4>
+                            <p>Precise and efficient management of library resources.</p>
+                        </div>
+                        <div class="card choose-card">
+                            <div class="icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+                            <h4>Time-Saving</h4>
+                            <p>Automated processes save time and reduce manual effort.</p>
+                        </div>
+                        <div class="card choose-card">
+                            <div class="icon-box"><i class="fa-solid fa-lock"></i></div>
+                            <h4>Secure & Reliable</h4>
+                            <p>Robust security measures to protect data and ensure system reliability.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- What We Offer Section -->
+            <section id="offers" class="section offers-section">
+                <div class="container">
+                    <div class="section-header-left">
+                        <h2 class="section-title">What We Offer</h2>
+                    </div>
+                    <div class="grid-5 offers-wrapper-grid">
+                        <div class="card offer-card">
+                            <div class="offer-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                            <h4>Easy Book Search</h4>
+                            <p>Quickly find books by title, author, or keyword.</p>
+                        </div>
+                        <div class="card offer-card">
+                            <div class="offer-icon"><i class="fa-solid fa-book-open"></i></div>
+                            <h4>Book Issue/Return</h4>
+                            <p>Streamline the process of issuing and returning books.</p>
+                        </div>
+                        <div class="card offer-card">
+                            <div class="offer-icon"><i class="fa-regular fa-calendar"></i></div>
+                            <h4>Due Date/Fine Tracking</h4>
+                            <p>Automated tracking of due dates and fines for overdue items.</p>
+                        </div>
+                        <div class="card offer-card">
+                            <div class="offer-icon"><i class="fa-solid fa-users"></i></div>
+                            <h4>User/Book Management</h4>
+                            <p>Manage member accounts and book inventory efficiently.</p>
+                        </div>
+                        <div class="card offer-card">
+                            <div class="offer-icon"><i class="fa-solid fa-shield"></i></div>
+                            <h4>Secure Login/Role-Based Access</h4>
+                            <p>Secure access with role-based permissions for different user types.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Books World
+                </a>
+                <ul class="footer-links-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col footer-middle">
+                <ul class="footer-links-middle">
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+                <div class="copyright">
+                    <p>&copy; 2026 Academica Library. All rights reserved.</p>
+                </div>
+            </div>
+            
+            <div class="footer-col address-col">
+                <h4 class="footer-title">Address</h4>
+                <p>12A,Car street, Egmore</p>
+                <p>chennai-60001</p>
+            </div>
+
+            <div class="footer-col email-col">
+                <h4 class="footer-title">Email</h4>
+                <p>booksworld@gmail.com</p>
+                <div class="social-section">
+                    <h4 class="footer-title">Social</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

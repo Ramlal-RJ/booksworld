@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Books World Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo-container">
+        <!-- Logo Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="logo-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true" >
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <span class="logo-text">Books World</span>
+      </div>
+      
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#" class="nav-link">Home</a>
+        <a href="#" class="nav-link">Books</a>
+        <a href="#" class="nav-link">About</a>
+        <a href="#" class="nav-link">Contact</a>
+        <button class="btn btn-primary">Login</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-content container">
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+      <div class="welcome-text">
+        <h1 class="welcome-title select-text">Welcome back! User</h1>
+        <p class="welcome-subtitle select-text">Here's a quick overview of your library account.</p>
+      </div>
+      <div class="logout-action">
+        <button class="btn btn-secondary">Log out</button>
+      </div>
+    </section>
+
+    <!-- Summary Info Cards -->
+    <section class="summary-cards">
+      <div class="summary-card">
+        <span class="summary-label select-text">Books Borrowed</span>
+        <span class="summary-value select-text">5</span>
+      </div>
+      <div class="summary-card">
+        <span class="summary-label select-text">Due Books</span>
+        <span class="summary-value select-text">2</span>
+      </div>
+      <div class="summary-card">
+        <span class="summary-label select-text">Fines</span>
+        <span class="summary-value select-text">$0.00</span>
+      </div>
+    </section>
+
+    <!-- Quick Links Section -->
+    <section class="quick-links">
+      <h2 class="section-title select-text">Quick Links</h2>
+
+      <!-- Card: Search Books -->
+      <article class="link-card">
+        <div class="link-card-content">
+          <h3 class="link-card-title select-text">Search Books</h3>
+          <p class="link-card-desc select-text">Explore our extensive collection of books and resources.</p>
+          <button class="btn btn-outline">Go</button>
+        </div>
+        <div class="link-card-image">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80" alt="Books and vase illustration" />
+        </div>
+      </article>
+
+      <!-- Card: My Books -->
+      <article class="link-card">
+        <div class="link-card-content">
+          <h3 class="link-card-title select-text">My Books</h3>
+          <p class="link-card-desc select-text">View and manage your borrowed books and reservations.</p>
+          <button class="btn btn-outline">Go</button>
+        </div>
+        <div class="link-card-image">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=80" alt="Stack of books illustration" />
+        </div>
+      </article>
+
+      <!-- Card: History -->
+      <article class="link-card">
+        <div class="link-card-content">
+          <h3 class="link-card-title select-text">History</h3>
+          <p class="link-card-desc select-text">Review your past borrowing activity and reading history.</p>
+          <button class="btn btn-outline">Go</button>
+        </div>
+        <div class="link-card-image">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Books with cactus illustration" />
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container container">
+      <!-- Left Column: Logo & Site Links -->
+      <div class="footer-col brand-col">
+        <div class="footer-logo">
+          <svg xmlns="http://www.w3.org/2000/svg" class="logo-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true" >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <span class="logo-text">Books World</span>
+        </div>
+        <nav class="footer-nav">
+          <a href="#" class="footer-link">Home</a>
+          <a href="#" class="footer-link">Books</a>
+          <a href="#" class="footer-link">About</a>
+          <a href="#" class="footer-link">Contact</a>
+        </nav>
+      </div>
+
+      <!-- Middle Column: Terms -->
+      <div class="footer-col nav-col">
+        <nav class="footer-nav">
+          <a href="#" class="footer-link">Terms of Service</a>
+          <a href="#" class="footer-link">Privacy Policy</a>
+          <a href="#" class="footer-link">Contact Us</a>
+        </nav>
+      </div>
+
+      <!-- Address Column -->
+      <div class="footer-col address-col">
+        <h3 class="footer-heading select-text">Address</h3>
+        <p class="footer-text select-text">45,west street, cornrer</p>
+        <p class="footer-text select-text">3erg floor, chennai-60001</p>
+      </div>
+
+      <!-- Email & Social Column -->
+      <div class="footer-col contact-col">
+        <div class="email-section">
+          <h3 class="footer-heading select-text">Email</h3>
+          <p class="footer-text select-text">paygen1234@gmail.com</p>
+        </div>
+        <div class="social-section">
+          <h3 class="footer-heading select-text">Social</h3>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook" class="social-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22.675 0h-21.35C.6 0 0 .6 0 1.325v21.351C0 23.4.6 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.894-4.788 4.659-4.788 1.325 0 2.466.099 2.797.143v3.24l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.31h3.59l-.467 3.622h-3.123V24h6.116C23.4 24 24 23.4 24 22.675V1.325C24 .6 23.4 0 22.675 0z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="WhatsApp" class="social-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.52 3.48A11.88 11.88 0 0012 0C5.373 0 0 5.373 0 12a11.88 11.88 0 001.64 6.04L0 24l5.96-1.64A11.88 11.88 0 0012 24c6.627 0 12-5.373 12-12 0-3.2-1.25-6.2-3.48-8.52zm-8.52 17.04a8.4 8.4 0 01-4.52-1.28l-.32-.2-3.16.88.88-3.12-.2-.32a8.4 8.4 0 1111.32 4.04zm4.52-5.6c-.24-.12-1.44-.72-1.68-.8-.24-.08-.4-.12-.56.12s-.64.8-.8.96c-.16.16-.32.18-.56.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.44-1.34-1.68-.14-.24 0-.36.1-.48.1-.1.24-.26.36-.4.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.56-1.36-.76-1.86-.2-.48-.4-.42-.56-.42-.14 0-.3-.02-.46-.02s-.42.06-.64.3c-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.68 2.56 4.08 3.58.57.25 1.02.4 1.37.52.58.18 1.1.15 1.52.09.46-.07 1.44-.59 1.64-1.16.2-.56.2-1.04.14-1.16-.06-.12-.22-.18-.46-.3z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="social-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5A4.25 4.25 0 0016.25 3.5h-8.5zm8.75 2a1 1 0 110 2 1 1 0 010-2zm-4.25 1.25a4.5 4.5 0 110 9 4.5 4.5 0 010-9zm0 1.5a3 3 0 100 6 3 3 0 000-6z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="YouTube" class="social-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M23.498 6.186a2.997 2.997 0 00-2.11-2.12C19.6 3.5 12 3.5 12 3.5s-7.6 0-9.388.566a2.997 2.997 0 00-2.11 2.12A31.2 31.2 0 000 12a31.2 31.2 0 00.502 5.814 2.997 2.997 0 002.11 2.12C4.4 20.5 12 20.5 12 20.5s7.6 0 9.388-.566a2.997 2.997 0 002.11-2.12A31.2 31.2 0 0024 12a31.2 31.2 0 00-.502-5.814zM9.75 15.5v-7l6 3.5-6 3.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom select-text">
+      © 2024 Academica Library. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

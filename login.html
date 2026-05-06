@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Books World</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Specific Styles for Login Page */
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        main {
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+        }
+
+        .login-wrapper {
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        .login-wrapper h2 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 40px;
+            color: var(--text-primary);
+        }
+
+        .login-form {
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: var(--text-primary);
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 14px 15px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: inherit;
+            color: var(--text-primary);
+            transition: border-color 0.2s;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .form-group input::placeholder {
+            color: #8c96a3;
+        }
+
+        .role-buttons {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .btn-role {
+            background: var(--white);
+            border: 1px solid #d1d5db;
+            color: var(--text-primary);
+            padding: 10px 24px;
+            font-weight: 500;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            transition: all 0.2s;
+        }
+
+        .btn-role:hover {
+            background-color: #f9fafb;
+        }
+
+        .btn-role.active {
+            border-color: #d1d5db;
+            /* Based on image, the buttons look basically identical, no heavy outline for active state, just normal border */
+        }
+
+        .btn-login {
+            width: 100%;
+            padding: 14px;
+            font-size: 1.1rem;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        .register-link {
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .register-link a {
+            color: #6b7280;
+            font-weight: 500;
+        }
+
+        .register-link a:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+
+        /* Updated Footer styles for exact match with image */
+        .footer {
+            padding: 40px 0;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1.2fr 1.2fr 1.5fr 1.5fr;
+            gap: 40px;
+            align-items: start;
+        }
+        
+        .footer-links-list li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links-list a {
+            color: #4b5563;
+            font-weight: 500;
+            font-size: 1rem;
+        }
+
+        .footer-middle {
+            align-items: center;
+            text-align: center;
+        }
+        
+        .footer-links-middle {
+            text-align: center;
+            width: 100%;
+        }
+
+        .footer-links-middle li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links-middle a {
+            color: #4b5563;
+            font-weight: 500;
+            font-size: 1rem;
+        }
+
+        .address-col, .email-col {
+            text-align: center;
+        }
+
+        .footer-title {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #4b5563;
+        }
+        
+        .address-col p, .email-col p {
+            color: #4b5563;
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+        
+        .social-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 10px;
+        }
+        
+        .social-links {
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-links a {
+            color: #4b5563;
+            font-size: 1.2rem;
+        }
+
+        .copyright {
+            margin-top: 35px;
+            text-align: center;
+            width: 100%;
+        }
+        
+        .copyright p {
+            color: #4b5563;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-layer-group"></i>
+                Books World
+            </a>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#books">Books</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="login.html" class="btn btn-primary nav-login">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content for Login -->
+    <main>
+        <div class="container">
+            <div class="login-wrapper" style="margin: 0 auto;">
+                <h2>Welcome Back</h2>
+                
+                <form class="login-form">
+                    <div class="form-group">
+                        <label for="email">Email/User ID</label>
+                        <input type="text" id="email" placeholder="Enter  your email or user ID">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Enter  your password">
+                    </div>
+                    
+                    <div class="role-buttons">
+                        <button type="button" class="btn btn-role active">Student</button>
+                        <button type="button" class="btn btn-role">Librarian</button>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-login">Login</button>
+                    
+                    <div class="register-link">
+                        <a href="#">New user? Register</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo footer-logo">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Books World
+                </a>
+                <ul class="footer-links-list">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#books">Books</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col footer-middle">
+                <ul class="footer-links-middle">
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+                <div class="copyright">
+                    <p>&copy; 2024 Academica Library. All rights reserved.</p>
+                </div>
+            </div>
+            
+            <div class="footer-col address-col">
+                <h4 class="footer-title">Address</h4>
+                <p>45,west street, cornrer</p>
+                <p>3erg floor, chennai-60001</p>
+            </div>
+
+            <div class="footer-col email-col">
+                <h4 class="footer-title">Email</h4>
+                <p>paygen1234@gmail.com</p>
+                <div class="social-section">
+                    <h4 class="footer-title">Social</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple role button toggle script
+        const roleBtns = document.querySelectorAll('.btn-role');
+        roleBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                roleBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            });
+        });
+
+        // Custom login access logic
+        const loginForm = document.querySelector('.login-form');
+        if (loginForm) {
+            loginForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                const emailInput = document.getElementById('email').value.trim();
+                const passwordInput = document.getElementById('password').value.trim();
+
+                if (emailInput === 'Admin' && passwordInput === '1234') {
+                    window.location.href = 'libdash.html';
+                } else if (emailInput === 'User' && passwordInput === '5678') {
+                    window.location.href = 'userdash.html';
+                } else {
+                    alert('Invalid credentials. Please try again.\n\nHint: Use Admin/1234 or User/5678');
+                }
+            });
+        }
+    </script>
+</body>
+</html>

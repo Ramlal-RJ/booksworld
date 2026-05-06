@@ -1,0 +1,195 @@
+/* Fine Payment Page Specific Styles */
+
+.finepay-main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.page-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 30px;
+}
+
+/* Fine Details Card */
+.fine-details-card {
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+    overflow: hidden;
+}
+
+.fine-info {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.fine-info h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+.fine-info p {
+    font-size: 16px;
+    color: #666;
+}
+
+.fine-illustration {
+    width: 250px;
+    background-color: #f3dfc1; /* Match the beige color in the image */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border-radius: 0 8px 8px 0;
+}
+
+.illustration-box {
+    position: relative;
+    font-size: 80px;
+    color: #333;
+}
+
+.book-icon {
+    opacity: 0.8;
+}
+
+.dollar-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 40px;
+    color: #333;
+    background-color: #f3dfc1;
+    padding: 2px;
+}
+
+/* Payment Method Section */
+.payment-method-section {
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+.payment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #ffffff;
+    transition: all 0.2s ease;
+}
+
+.payment-option:hover {
+    border-color: #bbb;
+}
+
+.payment-option input[type="radio"] {
+    display: none;
+}
+
+.custom-radio {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    margin-right: 15px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.payment-option input[type="radio"]:checked + .custom-radio {
+    border-color: #1a1a1a;
+}
+
+.payment-option input[type="radio"]:checked + .custom-radio::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 10px;
+    height: 10px;
+    background-color: #1a1a1a;
+    border-radius: 50%;
+}
+
+.option-text {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+.action-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.btn-pay-now {
+    background-color: #f89f1b; /* Orange/Yellow from design */
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(248, 159, 27, 0.3);
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-pay-now:hover {
+    background-color: #e58d13;
+}
+
+.btn-pay-now:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 5px rgba(248, 159, 27, 0.3);
+}
+
+.terms-text {
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+    margin-top: 30px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .fine-details-card {
+        flex-direction: column;
+    }
+    
+    .fine-illustration {
+        width: 100%;
+        height: 150px;
+        border-radius: 0 0 8px 8px;
+    }
+}
